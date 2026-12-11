@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buat Rani 🌹</title>
+<style>
+  body { margin:0; font-family:'Segoe UI', sans-serif; background:#dbeafe; text-align:center; overflow-x:hidden; }
+  .card { background:white; border-radius:20px; padding:30px 25px; max-width:420px; margin:30px auto; box-shadow:0 10px 30px rgba(147,197,253,0.4); position:relative; z-index:10; }
+  h1 { color:#60a5fa; font-size:26px; }
+  p { color:#555; line-height:1.7; font-size:17px; text-align:center; }
+  .center { text-align:center; }
+
+  /* MAWAR PINK BERTERBANGAN */
+  .mawar { position:fixed; top:-50px; font-size:24px; z-index:1; animation: jatuh linear infinite; pointer-events:none; }
+  @keyframes jatuh {
+    0% { transform: translateY(-50px) rotate(0deg); opacity:1; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity:0.8; }
+  }
+  .m1 { left:5%; animation-duration:5s; animation-delay:0s; }
+  .m2 { left:15%; animation-duration:7s; animation-delay:1s; font-size:18px; }
+  .m3 { left:25%; animation-duration:6s; animation-delay:0.5s; }
+  .m4 { left:35%; animation-duration:8s; animation-delay:1.5s; font-size:28px; }
+  .m5 { left:50%; animation-duration:5.5s; animation-delay:0.2s; }
+  .m6 { left:65%; animation-duration:7.5s; animation-delay:1.2s; font-size:20px; }
+  .m7 { left:75%; animation-duration:6.5s; animation-delay:0.8s; }
+  .m8 { left:85%; animation-duration:5s; animation-delay:0s; font-size:26px; }
+  .m9 { left:92%; animation-duration:8.5s; animation-delay:2s; font-size:18px; }
+  .m10 { left:45%; animation-duration:9s; animation-delay:1.8s; }
+
+  #pembuka { position:fixed; top:0; left:0; width:100%; height:100%; background:#dbeafe; display:flex; flex-direction:column; justify-content:center; align-items:center; z-index:999; }
+  .btn-buka { background:#60a5fa; color:white; border:none; padding:16px 30px; border-radius:30px; font-size:18px; cursor:pointer; }
+  #isi-web { display:none; }
+</style>
+</head>
+<body>
+
+<!-- MAWAR PINK BERTERBANGAN -->
+<div class="mawar m1">🌹</div>
+<div class="mawar m2">🌸</div>
+<div class="mawar m3">🌹</div>
+<div class="mawar m4">💗</div>
+<div class="mawar m5">🌹</div>
+<div class="mawar m6">🌸</div>
+<div class="mawar m7">🌹</div>
+<div class="mawar m8">💗</div>
+<div class="mawar m9">🌹</div>
+<div class="mawar m10">🌸</div>
+
+<!-- LAYAR PERTAMA -->
+<div id="pembuka">
+  <p style="font-size:30px;">🌹💙🌹</p>
+  <h1 style="color:#60a5fa;">Ada Pesan Buat Rani!</h1>
+  <p style="color:#555;">Klik tombol di bawah ya wak!</p>
+  <button class="btn-buka" onclick="bukaWeb()">💙 Klik Untuk Buka 💙</button>
+  <p style="font-size:13px; color:#60a5fa;">+ ada suara login ML + lagu 🎶</p>
+</div>
+
+<!-- ISI WEB - SAMA PERSIS KAYAK FOTO LU -->
+<div id="isi-web">
+<div class="card">
+  <p class="center" style="font-size:22px; letter-spacing:6px;">🌹💙🌹</p>
+  <h1 class="center">semangat terus ya wak! 💙</h1>
+  <p class="center" style="font-size:22px;">🌹🌸🌹</p>
+
+  <p>semangat terus ya wakk jangan sampe stres gara gara tugas hahaha kalo lu butuh apa apa ada guaa aman ajaa gua bakalan ada buat lu, makasi banyak ya Wak jadi temen gua anjay gelo ohh ya wak jangan lupa buat imo, gua yang gendong tenang aja huahhaha gua kan jago</p>
+
+  <p class="center"><b>semangat wak! lu pasti bisa! 💙🌹</b></p>
+  <p class="center" style="font-size:13px; color:#60a5fa; background:#eff6ff; padding:10px; border-radius:30px;">🎶 Lagi muter: Backstreet Boys - Shape Of My Heart 🎶<br>Looking back on the things I've done...</p>
+
+  <p class="center" style="font-size:22px; margin-top:25px;">🌹💙🌹</p>
+</div>
+</div>
+
+<!-- SUARA LOGIN ML -->
+<audio id="suaraML" preload="auto">
+  <source src="welcome-ml.mp3" type="audio/mpeg">
+  <source src="https://www.myinstants.com/media/sounds/welcome-to-mobile-legends.mp3" type="audio/mpeg">
+</audio>
+
+<!-- LAGU BACKSTREET BOYS -->
+<iframe id="musik" width="0" height="0" src="" frameborder="0" allow="autoplay" style="position:fixed; width:1px; height:1px; opacity:0; pointer-events:none;"></iframe>
+
+<script>
+  function bukaWeb(){
+    // 1. BUNYIIN SUARA LOGIN ML DULU
+    var ml = document.getElementById('suaraML');
+    ml.play();
+
+    // 2. BUKA WEB NYA
+    document.getElementById('pembuka').style.display = 'none';
+    document.getElementById('isi-web').style.display = 'block';
+
+    // 3. ABIS 3 DETIK, BARU NYALAIN LAGU SHAPE OF MY HEART
+    setTimeout(function(){
+      document.getElementById('musik').src = "https://www.youtube.com/embed/OT5msu-dap8?autoplay=1&loop=1&playlist=OT5msu-dap8";
+    }, 3000);
+  }
+</script>
+</body>
+</html>
